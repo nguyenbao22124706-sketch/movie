@@ -1,0 +1,181 @@
+*{
+    margin:0px;
+    padding:0px;
+    box-sizing: border-box;
+}
+body{
+    font-family: Arial, Helvetica, sans-serif;
+}
+.container{
+    display:flex;
+}
+.left{
+    width: 15%;
+    background-color: #102040;
+    height:100vh;
+    color:white;
+    display:flex;
+    flex-direction: column;
+}
+.header{
+    margin: 20px;
+    font-size: 25px;
+    text-align: center;
+}
+.menu{
+    font-size: 10px;
+    color:rgb(190, 190, 190);
+    margin: 10px 20px 0px;
+}
+.item{
+    margin: 10px;
+    border-radius: 5px;
+    padding:8px;
+    cursor:pointer;
+}
+.item:hover{
+    background-color: blue;
+}
+i{
+    margin: 0px 15px 0px 0px;
+}
+.right{
+    flex:1;
+    background-color: rgb(239, 239, 239);
+}
+.header-right{
+    width:100%;
+    border:1px solid;
+    padding: 20px 30px;
+}
+.tongquan{
+    font-size: 25px;
+    font-weight: bold;
+}
+.tab{
+    display:none;
+    margin: 10px 20px;
+}
+#trangchu{
+    display:block;
+}
+.list{
+    display:flex;
+    flex-wrap: wrap;
+}
+.list-1{
+    display:flex;
+    margin: 20px;
+    width: 250px;
+    border:1px solid black;
+    padding: 30px 0px;
+    align-items: center;
+    gap:10px;
+    background-color: white;
+    border-radius: 10px;
+}
+.icon{
+    margin: 0px 10px;
+}
+.content-2{
+    display:flex;
+    flex-direction:column;
+    gap:4px;
+}
+.content-2 > .title{
+    color:gray;
+    font-size: 14px;
+    font-weight: bold;
+}
+.content-2 > .number{
+    font-size: 40px;
+    font-weight: bold;
+}
+
+.movie-table{
+    border:1px solid black;
+    width: 80%;
+    height: 100px;
+    border-collapse:collapse;
+}
+.movie-table th,tr{
+    text-align: center;
+    border:1px solid black;
+}
+.push{
+    padding: 15px;
+    width: 80%;
+    display:flex;
+    justify-content: end;
+}
+.push1{
+    background-color: rgb(133, 248, 133);
+    width: 120px;
+    border-radius: 8px;
+    text-align: center;
+    padding: 10px;
+    cursor: pointer;
+}
+.push1:hover{
+    background-color: green;
+}
+.thongke{
+    border-radius: 8px;
+    background-color: white;
+    margin:-15px auto;
+    padding: 10px;
+    width: 60%;
+    height: auto;
+}
+.form-table{
+    width: 100%;
+}
+
+.form-table tr,td{
+    padding: 10px;
+}
+#themphim{
+    display:none;
+}
+td button{
+    border: 1px solid green;
+    padding: 10px;
+    background-color: rgb(167, 255, 167);
+    border-radius: 8px;
+    cursor:pointer;
+}
+.lichchieu{
+    margin: 20px;
+    border-collapse: collapse;
+}
+.lichchieu tr,.lichchieu th{
+    width: 200px;
+    height: 50px;
+}
+.phongchieu{
+    margin: 20px;
+    border-collapse: collapse;
+}
+.phongchieu tr,.phongchieu th{
+    width: 200px;
+    height: 50px;
+}
+.veDat{
+    margin: 20px;
+    border-collapse: collapse;
+}
+.veDat tr,.veDat th{
+    width: 200px;
+    height: 50px;
+}
+
+#themphong{
+    display:none;
+}
+#themShowtime{
+    display: none;
+}
+.showtime-container{
+    max-height: 300px;
+    overflow-y: auto;
+}

@@ -1,0 +1,158 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+body{
+    font-family: Arial, Helvetica, sans-serif;
+}
+.content{
+    width: 100%;
+}
+.background{
+    background-image: url('background-dangnhap.png');
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 100vh;
+}
+.header{
+    display:flex;
+    color:white;
+    justify-content: space-between;
+}
+.header1{
+    margin: 20px 30px;
+    font-size: 25px;
+    font-weight: bold;
+}
+.header2{
+    margin: 20px 30px;
+    display: flex;
+    width: 350px;
+    justify-content: space-between;
+}
+.fa-solid.fa-film{
+    margin-right:10px;
+}
+.chuyenDangnhap{
+    border: 1px solid red;
+    color:red;
+    background-color: black;
+    padding: 5px 10px;
+    cursor: pointer;
+    margin-left: 30px;
+    border-radius: 5px;
+}
+.body{
+    width: 50%;
+    margin:50px 80px;
+}
+.title{
+    font-size: 40px;
+    font-weight: bold;
+    color:white;
+}
+.hr{
+    margin: 8px 0px;
+    border-bottom: 3px solid rgb(148, 0, 0);
+    width:60px;
+}
+.title1{
+    margin-top: 8px;
+    color:white;
+}
+.table{
+    margin-top: 20px;
+}
+table{
+    color:white;
+    width: 85%;
+}
+.table td:nth-child(odd){
+    width:8%;
+    text-align: center;
+    font-size: 20px;
+    color:red;
+    background-color:rgba(250, 187, 187,0.2);
+    border-radius: 200px;
+}
+.table div:nth-child(1){
+    font-weight: bold;
+    font-size: 13px;
+}
+.table div:nth-child(2){
+    font-size: 13px;
+    color: rgb(203, 203, 203);
+}
+.body-content{
+    display: flex;
+}
+.form{
+    flex:1;
+}
+.table2{
+    margin-top: 20px;
+}
+.table2 i{
+    font-size: 50px;
+    color:red;
+}
+.table2 table{
+    text-align: center;
+    border-collapse: collapse;
+}
+.title-form{
+    font-size: 25px;
+    font-weight: bold;
+}
+.title-muc{
+    font-size: 14px;
+    color:rgb(180, 180, 180);
+}
+.table3{
+    display:flex;
+    justify-content: center;
+}
+.table3 table{
+    text-align: left;
+    width:90%;
+}
+.table3 td{
+    height: 30px;
+}
+.table3 td:nth-child(odd){
+    font-weight: bold;
+}
+.table3 input{
+    border:1px solid;
+    width: 100%;
+    border-radius: 5px;
+    padding: 10px 20px;
+}
+.table3 button{
+    border: 1px solid red;
+    border-radius: 5px;
+    padding: 10px;
+    width: 100%;
+    background-color: red;
+    cursor: pointer;
+    color:white;
+    font-weight: bold;
+    font-size: 16px;
+}
+.fa-solid.fa-user-shield{
+    font-size: 14px;
+}
+.table4{
+    display:flex;
+    justify-content: center;
+}
+.table4 table{
+    width:90%;
+    text-align: left;
+}
+.table4 div{
+    font-size: 10px;
+    line-height: 15px;
+}

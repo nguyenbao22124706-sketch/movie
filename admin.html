@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <link rel="stylesheet" href="admin.css">
+</head>
+<body>
+    <div class="container">
+        <div class="left">
+            <div class="header"><i class="fa-solid fa-clapperboard"></i>B&H Movies</div>
+            <div class="menu">MENU</div>
+            <div class="item" onclick="showtab('trangchu')"><i class="fa-solid fa-house"></i>Trang chủ</div>
+            <div class="item" onclick="showtab('phim')"><i class="fa-solid fa-film"></i>Phim mới nhất</div>
+            <div class="item" onclick="showtab('lichchieu')"><i class="fa-solid fa-calendar-days"></i>Lịch chiếu</div>
+            <div class="item" onclick="showtab('phongchieu')"><i class="fa-solid fa-door-open"></i>Phòng chiếu</div>
+            <div class="item" onclick="showtab('veDat')"><i class="fa-solid fa-ticket"></i>Vé đặt mới nhất</div>
+        </div>
+        <div class="right">
+            <div class="header-right">Trang chủ</div>
+            <div class="tab" id="trangchu">
+                <div class="tongquan">Tổng quan</div>
+                <div class="list">
+                    <div class="list-1">
+                        <div class="icon"><i style="border-radius:5px; background-color:rgb(201, 225, 255);padding:5px; font-size:40px;" class="fa-solid fa-film"></i></div>
+                        <div class="content-2">
+                            <div class="title">Tổng phim</div>
+                            <div class="number">1</div>
+                        </div>
+                    </div>
+                    <div class="list-1">
+                        <div class="icon"><i style="border-radius:5px; background-color:rgb(209, 253, 209);padding:5px; font-size:40px;" class="fa-solid fa-chair"></i></div>
+                        <div class="content-2">
+                            <div class="title">Phòng chiếu</div>
+                            <div class="number">1</div>
+                        </div>
+                    </div>
+                    <div class="list-1">
+                        <div class="icon"><i style="border-radius:5px; background-color:rgb(208, 208, 255);padding:5px; font-size:40px;" class="fa-regular fa-calendar"></i></div>
+                        <div class="content-2">
+                            <div class="title">Lịch chiếu hôm nay</div>
+                            <div class="number">1</div>
+                        </div>
+                    </div>
+                    <div class="list-1">
+                        <div class="icon"><i style="border-radius:5px; background-color:rgb(255, 235, 199);padding:5px; font-size:40px;" class="fa-solid fa-ticket"></i></div>
+                        <div class="content-2">
+                            <div class="title">Vé đã đặt hôm nay</div>
+                            <div class="number">1</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="tab" id="phim">
+                <div class="tongquan">Phim mới nhất</div>
+                <div class="movie">
+                    <table class="movie-table">
+                        <thead>
+                            <tr>
+                                <th>ID</th>
+                                <th>Tên phim</th>
+                                <th>Thể loại</th>
+                                <th>Poster</th>
+                                <th>Hành động</th>                           
+                            </tr>
+                        </thead>
+                        <tbody id="dsPhim"></tbody>
+                    </table>
+                </div>
+                <div class="push">
+                    <div class="push1" onclick="Themphim('themphim')">Thêm phim</div>
+                </div>
+                <div class="thongke" id="themphim">
+                    <table class="form-table">
+                        <thead>
+                            <tr>
+                                <td>Tên Phim:</td>
+                                <td><input type="text" id="tenPhim"></td>
+                                <td>Thể loại:</td>
+                                <td><input type="text" id="theLoai"></td>
+                            </tr>
+                            <tr>
+                                <td>Poster: </td>
+                                <td><input type="file" id="img"></td>
+                            </tr>
+                            <tr>
+                                <td colspan="4"><button type="button" onclick="luuPhim()">Lưu phim</button></td>
+                            </tr>
+                        </thead>
+                    </table>
+                </div>
+            </div>
+            <div class="tab" id="lichchieu">
+                <div class="tongquan">Lịch chiếu hôm nay</div>
+                <div class="showtime-container">
+                <table class="lichchieu">
+                    <thead>
+                        <tr>
+                            <th>ID</th>
+                            <th>Phim</th>
+                            <th>Phòng</th>
+                            <th>Ngày</th>
+                            <th>Giờ</th>
+                            <th>Giá vé</th>
+                            <th>Đã đặt</th>
+                        </tr>
+                    </thead>
+                    <tbody id="thongtin"></tbody>
+                </table>
+                </div>
+                <div class="push">
+                    <div class="push1" onclick="themShowtime()">
+                        Thêm lịch chiếu
+                    </div>
+                </div>
+                <div class="thongke" id="themShowtime">
+                    <table>
+                        <tr>
+                            <td>Phim: </td>
+                            <td>
+                                <select id="movieSelect"></select>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>Phòng: </td>
+                            <td>
+                                <select id="roomSelect"></select>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>Ngày</td>
+                            <td><input type="date" id="date"></td>
+                        </tr>
+                        <tr>
+                            <td>Giờ: </td>
+                            <td><input type="time" id="time"></td>
+                        </tr>
+                        <tr>
+                            <td>Giá vé: </td>
+                            <td><input type="number" id="giaVe"></td>
+                        </tr>
+                        <tr>
+                            <td>Đã đặt: </td>
+                            <td></td>
+                        </tr>
+                        <tr>
+                            <td colspan="2">
+                                <button type="button" onclick="luuLichChieu()">Lưu Lịch Chiếu</button>
+                            </td>
+                        </tr>
+                    </table>
+                    
+                </div>
+            </div>
+            <div class="tab" id="phongchieu">
+                <div class="tongquan">Phòng chiếu</div>
+                <table class="phongchieu">
+                        <thead>
+                            <tr>
+                                <th>ID</th>
+                                <th>Tên Phòng</th>
+                                <th>Số hàng</th>
+                                <th>Số cột</th>
+                                <th>Số ghế</th>
+                            </tr>
+                        </thead>
+                    <tbody id="dsPhong"></tbody>
+                </table>
+                <div class="push">
+                    <div class="push1" onclick="themPhong('themphong')">Thêm phim</div>
+                </div>
+                <div class="thongke" id="themphong">
+                    <table>
+                        <thead>
+                            <tr>
+                                <td>Tên phòng: </td>
+                                <td><input type="text" id="tenPhong"></td>
+                            </tr>
+                            <tr>
+                                <td>Số hàng: </td>
+                                <td><input type="number" id="soHang"></td>
+                                <td>Số cột: </td>
+                                <td><input type="number" id="soCot"></td>
+                            </tr>
+                            <tr>
+                                <td colspan="4"><button type="button" onclick="luuPhong()">Lưu Phòng Phim</button></td>
+                            </tr>
+                        </thead>
+                    </table>
+                </div>
+            </div>
+            <div class="tab" id="veDat">
+                <div class="tongquan">Vé đặt mới nhất</div>
+                <table class="veDat">
+                    <thead>
+                        <tr>
+                            <th>ID</th>
+                            <th>Người dùng</th>
+                            <th>Phim</th>
+                            <th>Suất chiếu</th>
+                            <th>Ghế</th>
+                            <th>Tổng tiền</th>
+                        </tr>
+                    </thead>
+                    <tbody id="ticket"></tbody>
+                </table>
+                <div class="push">
+                    <div class="push1" onclick = "themVe()">
+                        Đặt vé
+                    </div>
+                </div>
+                <div class="thongke" id="themVe">
+                    <table>
+                        <tr>
+                            <td>Người đặt</td>
+                            <td>
+                                <input type="text" id="userName">
+                            </td>
+                         </tr>
+
+                         <tr>
+                            <td>Suất chiếu</td>
+                            <td>
+                                <select id="showTimeSelect"></select>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>Ghế</td>
+                            <td>
+                                <input type="text" id="seat">
+                            </td>
+                        </tr>
+
+                        <tr>
+                            <td colspan="2">
+                                <button onclick="luuVe()">
+                                Lưu vé
+                                </button>
+                            </td>
+                        </tr>
+                    </table>
+                </div>
+                </div>
+        </div>
+    </div>
+    <script src="admin.js"></script>
+</body>
+</html>
